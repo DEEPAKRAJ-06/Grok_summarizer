@@ -1,0 +1,24 @@
+Transcript,Summary,Sentiment
+"
+**Agent:** Hello, thank you for calling QuickKart support. My name is Priya. How can I help you today?
+
+**Customer:** Hi Priya. I ordered a wireless mouse last week, but it still hasn’t arrived. The tracking link hasn’t updated in three days.
+
+**Agent:** I’m sorry about the delay. May I have your order number to look into this further?
+
+**Customer:** Yes, it’s 4578123.
+
+**Agent:** Thank you. I see your package was delayed due to logistics issues. I apologize for the inconvenience. We expect it to arrive in the next two days. Would you like me to send you the updated tracking details?
+
+**Customer:** Yes, that would be helpful. I needed the mouse for work, so the delay was a real hassle.
+
+**Agent:** I understand, and I apologize again. As compensation, I’d like to offer you a discount on your next purchase. I’ll also share the updated tracking details by email right away.
+
+**Customer:** Thanks, Priya. I appreciate your help.
+
+**Agent:** Of course! Is there anything else I can assist you with?
+
+**Customer:** No, that’s all for now.
+
+**Agent:** Thank you for calling QuickKart. Have a great day!
+","Customer reported a delayed delivery of a wireless mouse ordered from QuickKart, and agent Priya investigated, provided an update, offered compensation, and apologized for the inconvenience.",Frustrated/Negative
